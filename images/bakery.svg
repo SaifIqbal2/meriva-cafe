@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title description">
+  <title id="title">Croissant and coffee illustration</title>
+  <desc id="description">A golden flaky croissant beside a warm cup of coffee on a cafe table.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e4cc"/>
+      <stop offset="1" stop-color="#f8f3ea"/>
+    </linearGradient>
+    <linearGradient id="pastry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4c77c"/>
+      <stop offset="1" stop-color="#c9823c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#background)"/>
+  <circle cx="496" cy="89" r="46" fill="#e5c7a0" opacity=".45"/>
+  <path d="M0 343c150-26 287-5 400-18 80-9 139-2 200 13v82H0Z" fill="#dfc5a5"/>
+  <ellipse cx="281" cy="344" rx="197" ry="26" fill="#896345" opacity=".19"/>
+  <path d="M345 215h127v88c0 34-28 53-64 53s-63-19-63-53Z" fill="#fffaf1"/>
+  <path d="M470 229h24c27 0 37 15 37 37s-12 35-39 35h-22" fill="none" stroke="#e0cfba" stroke-width="15"/>
+  <ellipse cx="409" cy="216" rx="63" ry="16" fill="#4d2e21"/>
+  <path d="M378 216c10-15 28-14 37-3-6 16-25 19-37 3Z" fill="#dbb676"/>
+  <path d="M130 263c21-55 78-74 128-58 44-39 110-13 111 33 31 41-4 85-55 83-42 35-104 23-120-7-43 8-78-11-64-51Z" fill="url(#pastry)" stroke="#b87437" stroke-width="5"/>
+  <path d="M163 273c14-35 47-49 79-42M213 303c22-35 62-54 101-47M285 313c15-30 43-46 74-43" fill="none" stroke="#ffe0a2" stroke-linecap="round" stroke-width="13"/>
+  <path d="M177 246c4 30 24 54 48 69M251 211c-3 29 10 54 33 74M324 219c-12 23-8 47 8 66" fill="none" stroke="#ad6532" stroke-linecap="round" stroke-width="5" opacity=".6"/>
+  <path d="M359 284c21 18 62 20 94 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".7"/>
+  <g fill="#184b3a">
+    <path d="M95 159c32-39 58-31 70-15-23 3-40 14-57 32Z"/>
+    <path d="M523 151c-28-35-53-27-64-12 22 3 38 13 53 29Z"/>
+  </g>
+</svg>

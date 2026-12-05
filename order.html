@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a MERIVA Cafe order for your table at Jebel Sifah Marina.">
+  <title>Order Request | MERIVA Cafe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Shared header and navigation keep the four pages easy to explore. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="MERIVA Cafe home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-copy">
+          <strong>MERIVA CAFE</strong>
+          <span>Jebel Sifah Marina · Oman</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html" aria-current="page">Order</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- A short labelled form gathers only the details needed for a table request. -->
+    <section class="page-shell order-layout" aria-labelledby="order-title">
+      <div class="order-aside">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Something good, coming up</p>
+        <h1 id="order-title">Your table,<br>your coffee<span class="title-period">.</span></h1>
+        <p>Tell us what you'd like and where you're sitting. The cafe team can help with your request when you're ready.</p>
+        <div class="order-aside-note">
+          <span class="note-icon" aria-hidden="true">✳</span>
+          <p>Take a look at the <a href="menu.html">menu</a> if you'd like to check ingredients or availability first.</p>
+        </div>
+        <img class="order-illustration" src="images/coffee-hot.svg" alt="Illustration of a warm cup of coffee with a heart on the foam.">
+      </div>
+
+      <article class="form-panel" aria-label="Order request form">
+        <p class="form-step">A quick request <span>·</span> About 1 minute</p>
+        <form id="orderForm">
+          <div class="field">
+            <label for="customerName">Customer name <span aria-hidden="true">*</span></label>
+            <input id="customerName" name="customerName" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+
+          <div class="field">
+            <label for="phoneNumber">Phone number <span aria-hidden="true">*</span></label>
+            <input id="phoneNumber" name="phoneNumber" type="tel" autocomplete="tel" placeholder="+968 9XXXXXXX" pattern="(\+968\s?)?[79][0-9]{7}" title="Enter an Oman mobile number: 8 digits beginning with 7 or 9, optionally preceded by +968." required>
+            <small>Oman mobile: 8 digits, starting with 7 or 9. You can include +968.</small>
+          </div>
+
+          <div class="field">
+            <label for="tableNumber">Table number <span aria-hidden="true">*</span></label>
+            <input id="tableNumber" name="tableNumber" type="number" min="1" max="30" step="1" placeholder="e.g. 01" inputmode="numeric" required>
+          </div>
+
+          <div class="field">
+            <label for="menuItem">Select a drink or item <span aria-hidden="true">*</span></label>
+            <select id="menuItem" name="menuItem" required>
+              <option value="" selected disabled>Choose from the menu</option>
+              <option value="Americano">Americano — OMR 1.500</option>
+              <option value="Spanish Latte">Spanish Latte — OMR 1.900</option>
+              <option value="Coffee + Croissant Morning Offer">Coffee + Croissant Morning Offer — OMR 2.500</option>
+              <option value="Iced Americano">Iced Americano — OMR 1.600</option>
+              <option value="Iced Latte">Iced Latte — OMR 1.800</option>
+              <option value="Iced Mocha">Iced Mocha — OMR 1.900</option>
+              <option value="Iced Spanish Latte">Iced Spanish Latte — OMR 1.900</option>
+              <option value="Mango Berries Trifle">Mango Berries Trifle — OMR 2.500</option>
+              <option value="Kinder Cake">Kinder Cake — OMR 2.300</option>
+              <option value="Tiramisu">Tiramisu — OMR 2.500</option>
+              <option value="Matilda Cake">Matilda Cake — OMR 2.300</option>
+              <option value="Croissant">Croissant — OMR 1.200</option>
+            </select>
+            <small>The Iced Pistachio Latte is currently sold out.</small>
+          </div>
+
+          <div class="field">
+            <label for="quantity">Quantity <span aria-hidden="true">*</span></label>
+            <input id="quantity" name="quantity" type="number" min="1" max="10" step="1" value="1" inputmode="numeric" required>
+          </div>
+
+          <div class="field">
+            <label for="specialNotes">Special notes <span class="optional">(optional)</span></label>
+            <textarea id="specialNotes" name="specialNotes" rows="3" placeholder="Anything else we should know?"></textarea>
+          </div>
+
+          <button class="button button-primary submit-button" type="submit">Send Order Request <span aria-hidden="true">→</span></button>
+          <p class="form-footnote">This demo confirms your request on this device. It does not send an order to the cafe.</p>
+        </form>
+
+        <!-- JavaScript fills this confirmation after native form validation succeeds. -->
+        <section class="confirmation-panel" id="orderConfirmation" hidden tabindex="-1" aria-labelledby="confirmation-title" aria-live="polite">
+          <span class="confirmation-icon" aria-hidden="true">✓</span>
+          <p class="eyebrow">Request ready</p>
+          <h2 id="confirmation-title">Thanks, <span id="confirmationName"></span>!</h2>
+          <p id="confirmationMessage">Here is your order request summary.</p>
+          <ul class="confirmation-list">
+            <li><strong>Table:</strong> <span id="confirmationTable"></span></li>
+            <li><strong>Item:</strong> <span id="confirmationItem"></span></li>
+            <li><strong>Quantity:</strong> <span id="confirmationQuantity"></span></li>
+          </ul>
+          <p class="preparation-note" id="preparationMessage"></p>
+          <button class="button button-outline" id="newOrderButton" type="button">Place another request</button>
+        </section>
+      </article>
+
+      <!-- The privacy notice is visible before and after the form is used. -->
+      <aside class="privacy-notice">
+        <span class="privacy-icon" aria-hidden="true">◇</span>
+        <p><strong>Your details stay private.</strong> Your name, phone number and table number are used solely to prepare and serve your table order. They are not stored permanently or shared with third parties.</p>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Shared footer provides the cafe location and useful external links. -->
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <a class="footer-brand" href="index.html">MERIVA <span>CAFE</span></a>
+      <p>Jebel Sifah Marina, Oman</p>
+      <div class="footer-links">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jebel+Sifah+Marina%2C+Oman" target="_blank" rel="noopener noreferrer">Find us <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/explore/search/keyword/?q=MERIVA%20Cafe%20Jebel%20Sifah" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <small class="footer-note">Good coffee, easy moments.</small>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse MERIVA Cafe's hot coffee, iced drinks, cakes and bakery at Jebel Sifah Marina.">
+  <title>Menu | MERIVA Cafe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Shared header and navigation keep the four pages easy to explore. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="MERIVA Cafe home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-copy">
+          <strong>MERIVA CAFE</strong>
+          <span>Jebel Sifah Marina · Oman</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Category and availability controls filter the menu without a page reload. -->
+    <section class="page-shell menu-page" aria-labelledby="menu-title">
+      <div class="page-intro menu-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Something good is brewing</p>
+        <h1 id="menu-title">The menu<span class="title-period">.</span></h1>
+        <p>Find a new favourite or order your usual. Every item comes with its price, ingredients and today's availability.</p>
+      </div>
+
+      <div class="menu-controls" aria-label="Menu filters">
+        <div class="filter-group" role="group" aria-label="Filter menu by category">
+          <button class="filter-button is-selected" id="filter-all" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-button" id="filter-hot" type="button" aria-pressed="false" data-filter="hot">Hot Coffee</button>
+          <button class="filter-button" id="filter-cold" type="button" aria-pressed="false" data-filter="cold">Cold Coffee</button>
+          <button class="filter-button" id="filter-sweet" type="button" aria-pressed="false" data-filter="sweet">Sweet &amp; Bakery</button>
+        </div>
+        <label class="availability-toggle" for="availableOnly">
+          <input id="availableOnly" type="checkbox">
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span>Available only</span>
+        </label>
+      </div>
+      <p class="menu-status" id="menuStatus" role="status" aria-live="polite">Showing all 13 menu items.</p>
+
+      <!-- Each menu card exposes its category and stock state to the filter script. -->
+      <div class="product-grid menu-grid" id="menuGrid">
+        <article class="product-card menu-card" data-category="hot" data-available="true">
+          <img class="product-image" src="images/coffee-hot.svg" alt="Illustration of an espresso-based Americano in a ceramic cup.">
+          <div class="product-content">
+            <p class="card-category">Hot Coffee</p>
+            <div class="product-title-row"><h2>Americano</h2><span class="price">OMR 1.500</span></div>
+            <p class="ingredients">Espresso and hot water, with a smooth, bold finish.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="hot" data-available="true">
+          <img class="product-image" src="images/coffee-hot.svg" alt="Illustration of a creamy Spanish latte served in a glass cup.">
+          <div class="product-content">
+            <p class="card-category">Hot Coffee</p>
+            <div class="product-title-row"><h2>Spanish Latte</h2><span class="price">OMR 1.900</span></div>
+            <p class="ingredients">Espresso, steamed milk and sweet condensed milk.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="hot" data-available="true">
+          <img class="product-image" src="images/bakery.svg" alt="Illustration of a fresh croissant served with a cup of coffee.">
+          <div class="product-content">
+            <p class="card-category">Hot Coffee</p>
+            <div class="product-title-row"><h2>Coffee + Croissant Morning Offer</h2><span class="price">OMR 2.500</span></div>
+            <p class="ingredients">A freshly brewed coffee of your choice and a buttery croissant.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="cold" data-available="true">
+          <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of a chilled iced Americano with ice cubes.">
+          <div class="product-content">
+            <p class="card-category">Cold Coffee</p>
+            <div class="product-title-row"><h2>Iced Americano</h2><span class="price">OMR 1.600</span></div>
+            <p class="ingredients">Espresso, cold water and ice.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="cold" data-available="true">
+          <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of a cold iced latte with milk and ice.">
+          <div class="product-content">
+            <p class="card-category">Cold Coffee</p>
+            <div class="product-title-row"><h2>Iced Latte</h2><span class="price">OMR 1.800</span></div>
+            <p class="ingredients">Espresso, chilled milk and ice.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="cold" data-available="true">
+          <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of an iced mocha topped with chocolate and ice.">
+          <div class="product-content">
+            <p class="card-category">Cold Coffee</p>
+            <div class="product-title-row"><h2>Iced Mocha</h2><span class="price">OMR 1.900</span></div>
+            <p class="ingredients">Espresso, milk, chocolate and ice.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="cold" data-available="true">
+          <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of an iced Spanish latte with milk and ice.">
+          <div class="product-content">
+            <p class="card-category">Cold Coffee</p>
+            <div class="product-title-row"><h2>Iced Spanish Latte</h2><span class="price">OMR 1.900</span></div>
+            <p class="ingredients">Espresso, cold milk and sweet condensed milk over ice.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="cold" data-available="false">
+          <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of a pistachio iced latte served over ice.">
+          <div class="product-content">
+            <p class="card-category">Cold Coffee</p>
+            <div class="product-title-row"><h2>Iced Pistachio Latte</h2><span class="price">OMR 1.900</span></div>
+            <p class="ingredients">Espresso, milk, pistachio and ice.</p>
+            <span class="stock-badge sold-out"><span aria-hidden="true">●</span> Sold Out</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="sweet" data-available="true">
+          <img class="product-image" src="images/dessert.svg" alt="Illustration of a mango and berry layered trifle in a glass.">
+          <div class="product-content">
+            <p class="card-category">Sweet &amp; Bakery</p>
+            <div class="product-title-row"><h2>Mango Berries Trifle</h2><span class="price">OMR 2.500</span></div>
+            <p class="ingredients">Layers of cream, mango and berries.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="sweet" data-available="true">
+          <img class="product-image" src="images/dessert.svg" alt="Illustration of a slice of chocolate Kinder-style cake.">
+          <div class="product-content">
+            <p class="card-category">Sweet &amp; Bakery</p>
+            <div class="product-title-row"><h2>Kinder Cake</h2><span class="price">OMR 2.300</span></div>
+            <p class="ingredients">Soft cake with chocolate and creamy filling.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="sweet" data-available="true">
+          <img class="product-image" src="images/dessert.svg" alt="Illustration of a tiramisu slice dusted with cocoa.">
+          <div class="product-content">
+            <p class="card-category">Sweet &amp; Bakery</p>
+            <div class="product-title-row"><h2>Tiramisu</h2><span class="price">OMR 2.500</span></div>
+            <p class="ingredients">Coffee-soaked layers with mascarpone cream and cocoa.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="sweet" data-available="true">
+          <img class="product-image" src="images/dessert.svg" alt="Illustration of a rich chocolate Matilda cake slice.">
+          <div class="product-content">
+            <p class="card-category">Sweet &amp; Bakery</p>
+            <div class="product-title-row"><h2>Matilda Cake</h2><span class="price">OMR 2.300</span></div>
+            <p class="ingredients">Rich chocolate sponge finished with chocolate ganache.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+
+        <article class="product-card menu-card" data-category="sweet" data-available="true">
+          <img class="product-image" src="images/bakery.svg" alt="Illustration of a flaky golden croissant fresh from the oven.">
+          <div class="product-content">
+            <p class="card-category">Sweet &amp; Bakery</p>
+            <div class="product-title-row"><h2>Croissant</h2><span class="price">OMR 1.200</span></div>
+            <p class="ingredients">A golden, buttery pastry with delicate, flaky layers.</p>
+            <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-cta">
+        <p>Ready to make it a coffee moment?</p>
+        <a class="button button-primary" href="order.html">Request an Order <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared footer provides the cafe location and useful external links. -->
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <a class="footer-brand" href="index.html">MERIVA <span>CAFE</span></a>
+      <p>Jebel Sifah Marina, Oman</p>
+      <div class="footer-links">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jebel+Sifah+Marina%2C+Oman" target="_blank" rel="noopener noreferrer">Find us <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/explore/search/keyword/?q=MERIVA%20Cafe%20Jebel%20Sifah" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <small class="footer-note">Good coffee, easy moments.</small>
+    </div>
+  </footer>
+</body>
+</html>

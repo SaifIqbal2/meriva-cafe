@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet MERIVA Cafe at Jebel Sifah Marina. Explore our coffee, treats and table-order request.">
+  <title>MERIVA Cafe | Coffee by the sea</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Shared header and navigation keep the four pages easy to explore. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="MERIVA Cafe home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-copy">
+          <strong>MERIVA CAFE</strong>
+          <span>Jebel Sifah Marina · Oman</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- A welcoming marina illustration introduces the cafe and its main actions. -->
+    <section class="hero page-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little pause by the water</p>
+        <h1 id="hero-title">Coffee<br>by the sea<span class="title-period">.</span></h1>
+        <p class="hero-intro">Welcome to MERIVA Cafe, your easy-going stop at Jebel Sifah Marina. Settle in for a favourite coffee, something sweet, and a view worth staying for.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="menu.html">View Menu <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="order.html">Request an Order <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note"><span class="note-dot" aria-hidden="true"></span> Your marina moment starts here</p>
+      </div>
+      <figure class="hero-art">
+        <img src="images/marina-coffee.svg" alt="Illustration of a fresh coffee beside the calm blue water and boats at Jebel Sifah Marina.">
+        <figcaption class="art-caption"><span aria-hidden="true">✦</span> Slow sips. Sea views.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Featured items preview the menu and make popular choices quick to find. -->
+    <section class="section-block featured-section" aria-labelledby="featured-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> A few cafe favourites</p>
+            <h2 id="featured-title">Made for your<br class="mobile-break"> marina moment</h2>
+          </div>
+          <a class="text-link" href="menu.html">Explore the full menu <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid featured-grid">
+          <article class="product-card">
+            <img class="product-image" src="images/coffee-hot.svg" alt="Illustration of a creamy Spanish latte in a glass cup.">
+            <div class="product-content">
+              <div class="product-title-row">
+                <h3>Spanish Latte</h3>
+                <span class="price">OMR 1.900</span>
+              </div>
+              <p class="ingredients">Espresso, milk and a gentle touch of sweet condensed milk.</p>
+              <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img class="product-image" src="images/coffee-cold.svg" alt="Illustration of a chilled cold brew coffee served over ice.">
+            <div class="product-content">
+              <div class="product-title-row">
+                <h3>Cold Brew</h3>
+                <span class="price">OMR 1.600</span>
+              </div>
+              <p class="ingredients">Slow-steeped coffee served chilled over ice.</p>
+              <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img class="product-image" src="images/bakery.svg" alt="Illustration of a golden croissant alongside a cup of coffee.">
+            <div class="product-content">
+              <div class="product-title-row">
+                <h3>Coffee + Croissant</h3>
+                <span class="price">OMR 2.500</span>
+              </div>
+              <p class="ingredients">Your coffee favourite and a flaky, buttery croissant.</p>
+              <span class="stock-badge available"><span aria-hidden="true">●</span> Available</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small feature cards echo the prototype's simple, easy-to-scan content. -->
+    <section class="page-shell feature-strip" aria-label="The MERIVA Cafe experience">
+      <article class="feature-item">
+        <span class="feature-number" aria-hidden="true">01</span>
+        <div><h2>By the marina</h2><p>A friendly coffee stop at Jebel Sifah Marina.</p></div>
+      </article>
+      <article class="feature-item">
+        <span class="feature-number" aria-hidden="true">02</span>
+        <div><h2>Clear choices</h2><p>Browse prices, ingredients and availability at a glance.</p></div>
+      </article>
+      <article class="feature-item">
+        <span class="feature-number" aria-hidden="true">03</span>
+        <div><h2>Easy requests</h2><p>Send a simple request for your table.</p></div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Shared footer provides the cafe location and useful external links. -->
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <a class="footer-brand" href="index.html">MERIVA <span>CAFE</span></a>
+      <p>Jebel Sifah Marina, Oman</p>
+      <div class="footer-links">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jebel+Sifah+Marina%2C+Oman" target="_blank" rel="noopener noreferrer">Find us <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/explore/search/keyword/?q=MERIVA%20Cafe%20Jebel%20Sifah" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <small class="footer-note">Good coffee, easy moments.</small>
+    </div>
+  </footer>
+</body>
+</html>

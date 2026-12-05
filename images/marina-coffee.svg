@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" role="img" aria-labelledby="title description">
+  <title id="title">Coffee by the sea</title>
+  <desc id="description">A warm cup of coffee overlooking the boats and blue water of a marina at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ead3b4"/>
+      <stop offset="1" stop-color="#f8ead7"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7fb0b4"/>
+      <stop offset="1" stop-color="#376f78"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#e7d8c5"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="610" fill="url(#sky)"/>
+  <circle cx="548" cy="148" r="68" fill="#d79c68" opacity=".8"/>
+  <path d="M0 271c91-25 164-19 247 3 91 24 175 6 264-7 79-12 143-2 209 13v330H0Z" fill="#d7c09f"/>
+  <path d="M0 300c125-24 204 15 311 9 138-9 260-42 409-9v310H0Z" fill="url(#water)"/>
+  <g fill="none" stroke="#d7eee6" stroke-linecap="round" opacity=".7">
+    <path d="M42 362h169M271 389h115M472 350h183M103 431h143M381 443h202M57 512h216M319 491h118M497 535h140" stroke-width="5"/>
+    <path d="M285 328h45M427 402h64M221 471h40M574 465h81" stroke-width="3"/>
+  </g>
+  <g fill="#f3e7d4">
+    <path d="M97 299h126l-17 17H115Z"/>
+    <path d="M348 306h107l-15 14h-78Z"/>
+    <path d="M522 294h126l-18 17h-88Z"/>
+  </g>
+  <g stroke="#f3e7d4" stroke-width="4" opacity=".9">
+    <path d="M158 299v-70l29 70M400 306v-58l24 58M578 294v-76l34 76"/>
+  </g>
+  <path d="M0 568c160-28 268-8 381 8 122 18 215-3 339-30v64H0Z" fill="#184b3a"/>
+  <ellipse cx="350" cy="511" rx="151" ry="33" fill="#163f34" opacity=".27"/>
+  <path d="M258 383h178v102c0 52-34 83-89 83s-89-31-89-83Z" fill="url(#cup)"/>
+  <path d="M436 404h34c35 0 48 20 48 47s-16 45-51 45h-35" fill="none" stroke="#e8dccb" stroke-width="20"/>
+  <path d="M270 401h154v20H270Z" fill="#75462f"/>
+  <ellipse cx="347" cy="402" rx="78" ry="16" fill="#4a2d21"/>
+  <path d="M322 401c4-17 41-18 49-3-7 12-29 17-49 3Z" fill="#e1b979"/>
+  <path d="M343 397c-13 9-11 20 0 25 10-6 14-16 0-25Z" fill="#f8ead7"/>
+  <path d="M287 478c29 24 83 30 124 4" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="6" opacity=".6"/>
+  <g fill="#e8dccb">
+    <path d="M102 164c28-22 48-21 72-1-26-5-45 0-61 16Z"/>
+    <path d="M610 110c19-16 36-15 53-2-19-3-31 1-44 12Z"/>
+  </g>
+  <g fill="#896345">
+    <circle cx="111" cy="113" r="4"/><circle cx="130" cy="104" r="3"/><circle cx="591" cy="188" r="3"/>
+  </g>
+</svg>

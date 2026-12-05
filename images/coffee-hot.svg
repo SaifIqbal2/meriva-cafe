@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title description">
+  <title id="title">Hot coffee illustration</title>
+  <desc id="description">A freshly made coffee in a cream ceramic cup on a warm cafe table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eee0cf"/>
+      <stop offset="1" stop-color="#f8f2e8"/>
+    </linearGradient>
+    <linearGradient id="mug" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#dfcfba"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <circle cx="493" cy="82" r="42" fill="#d8c1a1" opacity=".42"/>
+  <path d="M0 328c130-17 247 4 359-6 105-9 155-7 241 10v88H0Z" fill="#d5b898"/>
+  <ellipse cx="300" cy="333" rx="155" ry="27" fill="#896345" opacity=".22"/>
+  <path d="M169 159h229v138c0 49-44 77-114 77s-115-28-115-77Z" fill="url(#mug)"/>
+  <path d="M396 179h46c44 0 61 24 61 58s-19 57-63 57h-43" fill="none" stroke="#e0cfba" stroke-width="23"/>
+  <path d="M182 176h204v26H182Z" fill="#805338"/>
+  <ellipse cx="284" cy="177" rx="102" ry="21" fill="#4c2b1d"/>
+  <path d="M244 177c13-23 42-24 55-5-7 21-35 28-55 5Z" fill="#dbb676"/>
+  <path d="M268 168c-15 8-16 24-1 33 12-7 16-22 1-33Z" fill="#fbf0df"/>
+  <path d="M207 282c33 25 107 34 150 3" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7" opacity=".7"/>
+  <g fill="none" stroke="#896345" stroke-linecap="round" stroke-width="5" opacity=".58">
+    <path d="M235 137c-12-17 10-21 0-38M294 135c-12-16 10-23 0-41M349 137c-11-18 11-22 1-39"/>
+  </g>
+  <g fill="#184b3a">
+    <path d="M91 263c37-46 67-36 81-18-27 4-49 16-68 38Z"/>
+    <path d="M501 130c-36-44-65-34-79-16 27 3 47 15 66 36Z"/>
+  </g>
+  <path d="M68 348h463" stroke="#896345" stroke-width="3" opacity=".25"/>
+</svg>
